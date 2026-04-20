@@ -1,0 +1,116 @@
+﻿<Window x:Class="FrontEnd_Project.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Sample Architecture Viewer"
+        Height="720"
+        Width="1180"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#F4F7FB" Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Border Padding="20" Background="White" CornerRadius="16" Margin="0,0,0,18">
+            <StackPanel>
+                <TextBlock FontSize="28" FontWeight="Bold" Foreground="#14213D" Text="Container + Request Sample Architecture" />
+                <TextBlock Margin="0,8,0,0"
+                           FontSize="14"
+                           Foreground="#526077"
+                           Text="API: Entity, DataAccess, Repository, Business, DTO, Controller, DI | WPF: DTO, Services, MVVM, DI" />
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="16" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Padding="18" Background="White" CornerRadius="16">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock FontSize="22" FontWeight="Bold" Foreground="#14213D" Text="Containers" />
+                        <Button Grid.Column="1"
+                                Padding="16,8"
+                                Margin="12,0,0,0"
+                                Command="{Binding Containers.RefreshCommand}"
+                                Content="Load Containers" />
+                    </Grid>
+
+                    <TextBlock Grid.Row="1" Margin="0,10,0,12" Foreground="#526077" Text="{Binding Containers.StatusMessage}" />
+
+                    <DataGrid Grid.Row="2"
+                              AutoGenerateColumns="False"
+                              ItemsSource="{Binding Containers.Items}"
+                              IsReadOnly="True"
+                              HeadersVisibility="Column"
+                              CanUserAddRows="False">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Id" Binding="{Binding Id}" Width="70" />
+                            <DataGridTextColumn Header="Code" Binding="{Binding Code}" Width="160" />
+                            <DataGridTextColumn Header="Area" Binding="{Binding AreaName}" Width="160" />
+                            <DataGridTextColumn Header="Capacity Kg" Binding="{Binding CapacityKg}" Width="120" />
+                            <DataGridTextColumn Header="Fill %" Binding="{Binding FillPercent}" Width="120" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+
+            <Border Grid.Column="2" Padding="18" Background="White" CornerRadius="16">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock FontSize="22" FontWeight="Bold" Foreground="#14213D" Text="Requests" />
+                        <Button Grid.Column="1"
+                                Padding="16,8"
+                                Margin="12,0,0,0"
+                                Command="{Binding Requests.RefreshCommand}"
+                                Content="Load Requests" />
+                    </Grid>
+
+                    <TextBlock Grid.Row="1" Margin="0,10,0,12" Foreground="#526077" Text="{Binding Requests.StatusMessage}" />
+
+                    <DataGrid Grid.Row="2"
+                              AutoGenerateColumns="False"
+                              ItemsSource="{Binding Requests.Items}"
+                              IsReadOnly="True"
+                              HeadersVisibility="Column"
+                              CanUserAddRows="False">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Id" Binding="{Binding Id}" Width="70" />
+                            <DataGridTextColumn Header="Container Id" Binding="{Binding ContainerId}" Width="120" />
+                            <DataGridTextColumn Header="Area" Binding="{Binding AreaName}" Width="160" />
+                            <DataGridTextColumn Header="Request Date" Binding="{Binding RequestDate}" Width="180" />
+                            <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="120" />
+                            <DataGridTextColumn Header="Weight Kg" Binding="{Binding EstimatedWeightKg}" Width="120" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

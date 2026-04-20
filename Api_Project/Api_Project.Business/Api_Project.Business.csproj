@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Api_Project.DataAccess\Api_Project.DataAccess.csproj" />
+    <ProjectReference Include="..\Api_Project.DTO\Api_Project.DTO.csproj" />
+    <ProjectReference Include="..\Api_Project.Models\Api_Project.Models.csproj" />
+  </ItemGroup>
+</Project>

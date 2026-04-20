@@ -1,0 +1,8 @@
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.csproj.AssemblyReference.cache
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.AssemblyInfoInputs.cache
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.AssemblyInfo.cs
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.csproj.CoreCompileInputs.cache
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.MvcApplicationPartsAssemblyInfo.cs
+D:\ML_Project\SampleC#\Api_Project\obj\Debug\net8.0\Api_Project.MvcApplicationPartsAssemblyInfo.cache

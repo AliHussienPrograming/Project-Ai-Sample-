@@ -1,0 +1,11 @@
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\bin\Debug\net8.0\Api_Project.Models.deps.json
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\bin\Debug\net8.0\Api_Project.Models.dll
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\bin\Debug\net8.0\Api_Project.Models.pdb
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.AssemblyInfoInputs.cache
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.AssemblyInfo.cs
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.csproj.CoreCompileInputs.cache
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.dll
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\refint\Api_Project.Models.dll
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\Api_Project.Models.pdb
+D:\ML_Project\SampleC#\Api_Project\Api_Project.Models\obj\Debug\net8.0\ref\Api_Project.Models.dll
